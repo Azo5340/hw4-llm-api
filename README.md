@@ -1,4 +1,4 @@
-# AI 100 - Homework 4
+# AI 100 
 
 Interacting with an LLM API using code instead of a web interface.
 
